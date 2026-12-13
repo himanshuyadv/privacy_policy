@@ -2,11 +2,9 @@
 
 **Effective Date:** December 13, 2026
 
-This Privacy Policy describes how Auto Clicker ("the App") handles user information and permissions.
+This Privacy Policy explains how Auto Clicker ("the App") handles user information and permissions.
 
 Auto Clicker is a free Android application that helps users automate repetitive screen interactions, including taps and swipes, using Android's AccessibilityService API.
-
-Your privacy is important. The App is designed to operate without collecting or transmitting personal information.
 
 ## 1. Information Collection
 
@@ -21,18 +19,17 @@ The App does not require:
 
 ## 2. Accessibility Service Usage
 
-Auto Clicker uses Android's AccessibilityService API to provide its core automatic tapping and swiping functionality.
+Auto Clicker uses Android's AccessibilityService API exclusively to provide its core automatic tapping and swiping functionality.
 
-The Accessibility Service is used exclusively to:
-
+The Accessibility Service is used to:
 - Perform taps at positions configured by the user.
 - Perform swipe gestures configured by the user.
 - Execute automated interactions initiated by the user.
 - Support the App's automation controls.
 
-**Important Privacy Information:**
+### Privacy Protection
 
-- Accessibility permission is used only to provide the App's automation functionality.
+- Accessibility permission is used only for the App's automation functionality.
 - The App does not use AccessibilityService to collect personal information.
 - The App does not transmit screen content, passwords, or user input to external servers.
 - Automated actions are performed according to user configurations.
@@ -61,7 +58,7 @@ The App does not display advertisements and is completely free to use.
 
 Auto Clicker does not knowingly collect personal information from children or other users.
 
-Since the App does not collect personally identifiable information, no personal information is intentionally gathered through its functionality.
+No personally identifiable information is intentionally gathered through the App's functionality.
 
 ## 7. Security
 
@@ -73,13 +70,14 @@ Users should keep their Android devices secure and grant Accessibility permissio
 
 This Privacy Policy may be updated from time to time to reflect changes in the App's functionality or applicable privacy requirements.
 
-Any updates will be published on this page, along with the revised effective date.
+Any updates will be published on this page along with the revised effective date.
 
 ## 9. Contact Information
 
 If you have any questions or concerns regarding this Privacy Policy, please contact:
 
-**Developer:** Evolving Engineer  
+**Developer:** Evolving Engineer
+
 **Email:** arvindyadavramrup@gmail.com
 
 ---
